@@ -1,3 +1,5 @@
+# 06-21-2019
+* Fix swedish $ sign definition
 # 06-14-2019
 * Fixing OLED Driver for 128x64 displays (qmk#6085)
 * Add SH1106 OLED screen support (qmk#5787)
