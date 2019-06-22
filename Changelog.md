@@ -1,6 +1,8 @@
 # 06-14-2019
 * Fixing OLED Driver for 128x64 displays (qmk#6085)
 * Add SH1106 OLED screen support (qmk#5787)
+* Copy AVR Teensy Loader flashing logic to ARM (qmk#6016)
+* Change avr-gcc@7 for MacOS installation script to v8
 # 06-05-2019
 * Fix Eager Per Key and Eager Per Row debouncing stuck keys
 * Add additional pins for Teensy 3.x and LC
