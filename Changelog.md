@@ -1,3 +1,7 @@
+# 06-23-2019
+* Properly enable RGB Matrix Sleep functionality
+* Planck EZ layout macro Refactor
+* Add fix for compilation error when I2C and encoder were both enabled for Split Keyboards
 # 06-21-2019
 * Fix swedish $ sign definition
 # 06-14-2019
