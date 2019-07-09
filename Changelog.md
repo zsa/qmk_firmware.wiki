@@ -1,3 +1,5 @@
+# 06-26-2019
+* Fix br abnt2 keymap compilation error
 # 06-23-2019
 * Properly enable RGB Matrix Sleep functionality
 * Planck EZ layout macro Refactor
