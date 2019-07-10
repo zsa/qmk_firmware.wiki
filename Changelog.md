@@ -1,3 +1,13 @@
+# 07-09-2019
+* Removed doubled lines in eager_pk.c
+* Use QUANTUM_LIB_SRC for i2c_master.c inclusion (qmk#5617)
+* Fix parentheses in macros, and in general clean up quantum.h (qmk#5021)
+* Remove additional copyrighted songs 
+* Fix unselect_rows() in quantum/matrix.c
+* Fix linux_install.sh script for OpenSuse v 15.1 (qmk#6251)
+* Add makefile rules to .editorconfig
+* Fix chibios so the dfu-suffix is only applied once. (qmk#6270)
+* Add copyright year placeholders to new keyboard script (qmk#6280)
 # 06-26-2019
 * Fix br abnt2 keymap compilation error
 # 06-23-2019
