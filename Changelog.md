@@ -1,3 +1,36 @@
+# 07-21-2019
+* Fix: align planck ez default tapping toggle with ergodox
+
+# 07-18-2019
+* Update Docker Util Script and Travis to use new base container
+* QMK CLI and JSON Keymap support (qmk#6176)
+* Fix compiling json files (qmk#6340)
+* USBaspLoader bootloader option addition (qmk#6304)
+* add `objs-size` target to tmk_core/avr.mk (qmk#5490)
+* Add user-overridable callback for cancelling UCIS input (qmk#5564)
+* Remove Lock LED Example from quantum.c (qmk#5636)
+* Sendstring LUT improvements (qmk#5727)
+* Skip unsupported firmware check message in silent mode (qmk#5765)
+* Add sendstring LUTs for French keymaps (qmk#5830)
+* Add out of bound check for Leader Key Sequence array (qmk#5840)
+* shell.nex: downgrade gcc-arm-embedded (qmk#5913)
+* Adding rgb matrix speed into eeprom storage (qmk#5965)
+* Storing Backlight breathing state in EEPROM (qmk#6105)
+* Configure Vagrant to use qmk_base_container (qmk#6194)
+* Make Caps Lock delay more reasonable (qmk#6199)
+* Expand bootloader target to support most AVR boards (qmk#6255)
+* Add ARM I2Cv1 support to i2c_master (qmk#6262)
+* Align ARM i2c_readReg with AVR (qmk#6314)
+* Allow Combo feature to be enabled/disabled live (qmk#6318)
+* Remove the need to specify `NUM_OF_ENCODERS` for the encoder feature (qmk#6328)
+# 07-16-2019
+* Chore: align mod-tap and mouse keys times with the ergodox ez
+# 07-15-2019
+* Display Firmware size percentage (qmk#6307)
+* Fixing effects to respect user SAT and VAL levels (qmk#6275)
+* Switching rgb_config_t to use HSV struct (qmk#5033)
+# 07-14-2019
+* Add GPLv3 Headers to AVR I2C files
 # 07-09-2019
 * Removed doubled lines in eager_pk.c
 * Use QUANTUM_LIB_SRC for i2c_master.c inclusion (qmk#5617)
