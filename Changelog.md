@@ -1,3 +1,24 @@
+# 08-08-2019
+* (pending) Fix RGB Matrix Cycle Left-Right Animation (qmk#6421)
+* (pending) Fix MATRIX_X_PINS_RIGHT ARM compilation (qmk#6395)
+* (pending) Add support for TAP_CODE_DELAY to Hold-Tap keys (#5400)
+* (pending) Small fix to allow board to override split keyboard master check
+* (pending) Change xprintf() calls in rgblight.c to dprintf() (#6363)
+* (pending) (OLED) Added support for CR (qmk#6399) 
+* (pending) Removed print call to resolve #6364 (qmk#6413)
+* (pending) [Split] Add config option for DIRECT_PINS_RIGHT (qmk#6479)
+* (pending) Fix qmk_install.sh on Windows dropping to command prompt (qmk#6488)
+* (pending) MIDI: Fix basic noteon: send correct velocity (qmk#6476)
+* (pending) Use the older `universal_newlines` name instead of `text` (qmk#6506)
+* (pending) Improve backlight PWM pin support (qmk#6202) 
+* (pending) Use the older name instead of (qmk#6506)
+* (pending) Rename QK_TMK(_MAX) to QK_BASIC (qmk#6509)
+* (pending) Extend allowed range of tappable keycodes to include modifiers (qmk#5809)
+* (pending) Add some defaults for ATmega32A to mcu_selection.mk (qmk#6253) 
+* (pending) Mask off TD() parameter properly (#6143)
+
+
+
 # 07-21-2019
 * Fix: align planck ez default tapping toggle with ergodox
 
