@@ -1,3 +1,9 @@
+# 08-14-2019
+* Force EEPROM reset on flash (of new versions of firmwarm) (#147)
+* Fix EEConfig init timing issue on Planck EZ (#147)
+* Fix: Shutdown all LEDs before suspend (#148)
+* Set RGB Suspend to default (#149)
+
 # 08-08-2019
 * Fix RGB Matrix Cycle Left-Right Animation (qmk#6421)
 * Fix MATRIX_X_PINS_RIGHT ARM compilation (qmk#6395)
