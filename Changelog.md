@@ -1,8 +1,25 @@
+# 08-26-2019 (PENDING)
+* Add an alternative method for keyboard discovery to speed up build (qmk#6073)
+* Add support for different encoder pinout for right half of split keyboard #6521
+* Remove backslashes from template keymap #6548
+* Add ATmega32U2 to mcu_selection.mk #6561
+* Add a universal flash command for cli #6224
+* Added keycodes for swapping and unswapping the Control and OS keys (#6110)
+* Fixup Bootmagic code (#6386)
+* AVR GPIO macro defines more readable (#5937)
+* Relocate pca9555 driver to core (#6563)
+* Align flashing behaviour of dfu-util (#6578)
+* Add 'bootloadHID' flash target (#5587)
+* Refactor `qmk compile-json` to `qmk compile` (#6592)
+* Added OLED Display autoscroll during periods of OLED data inactivity (#6546)
+* Fix Typo in :flash target for missing bootloader (#6615)
+
 # 08-14-2019
 * Force EEPROM reset on flash (of new versions of firmwarm) (#147)
 * Fix EEConfig init timing issue on Planck EZ (#147)
 * Fix: Shutdown all LEDs before suspend (#148)
 * Set RGB Suspend to default (#149)
+* Fix Layer-Tap on some ARM boards
 
 # 08-08-2019
 * Fix RGB Matrix Cycle Left-Right Animation (qmk#6421)
