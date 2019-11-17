@@ -1,6 +1,21 @@
 # Pending
+* Preliminary Split ARM Stuff (qmk 6543, 6545, 6424, 7053)
+* ARM - Initial backlight support (qmk#6487)
+* rgblight_task logic fixes (qmk#7214)
+* Correct ARM STM32 I2C frequency. (qmk#7080)
+* Template Updates (qmk#7221)
+* Adds raw write function to the OLED driver (qmk#7237)
 
 # Staging
+## 11-04-2019
+* Refactor ps2avrgb i2c ws2812 to core (qmk#7183)
+* Reduce duplication for ARM/AVR ws2812 RGB Matrix Driver (qmk#7180)
+* Fix held key getting stuck when NKRO is toggled (qmk#6750)
+* Add python-pip as package dependency for archlinux (qmk#7041)
+* Move tmk_core/common/backlight to quantum/backlight (qmk#6710)
+* Fix bug in `do_code16()` (qmk#6935)
+* Fix small hiccup in snake animation (qmk#6858)
+
 ## 11-03-2019
 * Added uart config for using rn42 with at90usb1286 (qmk#6582)
 * Add binary support to tinyprintf (qmk#7024)
