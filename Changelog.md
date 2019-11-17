@@ -1,27 +1,83 @@
-# 08-26-2019 (PENDING)
-* Add an alternative method for keyboard discovery to speed up build (qmk#6073)
-* Add support for different encoder pinout for right half of split keyboard #6521
-* Remove backslashes from template keymap #6548
-* Add ATmega32U2 to mcu_selection.mk #6561
-* Add a universal flash command for cli #6224
-* Added keycodes for swapping and unswapping the Control and OS keys (#6110)
-* Fixup Bootmagic code (#6386)
-* AVR GPIO macro defines more readable (#5937)
-* Relocate pca9555 driver to core (#6563)
-* Align flashing behaviour of dfu-util (#6578)
-* Add 'bootloadHID' flash target (#5587)
-* Refactor `qmk compile-json` to `qmk compile` (#6592)
-* Added OLED Display autoscroll during periods of OLED data inactivity (#6546)
-* Fix Typo in :flash target for missing bootloader (#6615)
+# Pending
 
-# 08-14-2019
+# Staging
+## 11-03-2019
+* Added uart config for using rn42 with at90usb1286 (qmk#6582)
+* Add binary support to tinyprintf (qmk#7024)
+* Port DEBUG_MATRIX_SCAN_RATE to core (qmk#7029)
+* fix CONVERT_TO_PROTON_C_RXLED pins (qmk#7007)
+* Reorder Raw HID interface to match what the USB spec expects (qmk#6801)
+* Warp util.h functions in `extern "C"` (qmk#6762)
+* Fix quantum keymapsextra italian (qmk#6779)
+* Port drivers.txt changes from the Toolbox (qmk#6786)
+* add python3 to shell.nix (qmk#6774)
+* Correct casing for DS_Store in .gitignore (qmk#6787)
+* Add support for Void Linux systems to the qmk_install.sh script (qmk#5526)
+* Add support for 328P hardware backlight on B1/B2 (qmk#6776)
+* MILC: Use dashes instead of underscores for subcommands
+* Fix detection of ModemManager (qmk#7076)
+* [CLI] Add `qmk list_keyboards` (qmk#6927)
+* Use `keymap` instead of `username` variable for `qmk new_keymap` (qmk#6885)
+* Fix qmk doctor `bytes-like object is required` on linux
+* Configuration system for CLI (qmk#6708)
+* Generalize Tap Dance Layer functions (qmk#6629)
+* Fixing wrapping math logic for timer_expired functions (qmk#6746)
+* Add list-keymaps make target (qmk#5563)
+* DRV2605L Continuous Haptic Feedback Support (qmk#6461)
+* Updated split encoders so indexes are based on left hand encoders first (qmk#6382)
+* Smoother Linear Light Table (qmk#6764)
+
+# Released
+## 09-30-2019
+* Increase Ergodox EZ Debounce to 30
+* Update Bootloader.mk (qmk#6698)
+* Created new_keymap.py, python version of new_keymap.sh (qmk#6066)
+* Actually use correct bootloader not found message (qmk#6695)
+* Move Bootloader not found message to global variable (qmk#6688)
+* Add 328P to mcu_selection.mk (qmk#6682)
+* Adafruit BLE: set SPI2X bit only when F_CTU is 8MHz (qmk#6671)
+* Banish some more magic number (qmk#6662)
+* Update docker_build.sh: indentation fix, error echo function (qmk#6659)
+* Make USB polling rate configurable with a define (qmk#6668)
+* Add 16U2, 16U2, and USB646 to mcu_selection.mk (qmk#6566)
+* Fix battery level code in adafruit_ble.cpp (qmk#6648)
+* Add Dip Switch as a core feature (qmk#6140)
+* Add `dfu-grogrammer` to `pacman -S` (qmk#6619)
+* Fix msys2 not installing any packages because it can't find clang (qmk#6655)
+* readability enhancements
+* Add support for passing files at the command line
+* CLI command to format C code
+* Remove prescaler define from avr i2c as it was impossible to use (qmk#6617)
+* Fix Redefinition of OLED_TIMEOUT (qmk#6628)
+* Update submodule check to include LUFA (qmk#6661)
+* Fix the LUFA lib to use a submodule instead of just files (qmk#6245)
+* Enforce clang-format (qmk#6292)
+* LUFA USB Descriptor Cleanup (qmk#4871)
+
+## 08-26-2019
+* Add an alternative method for keyboard discovery to speed up build (qmk#6073)
+* Add support for different encoder pinout for right half of split keyboard (qmk#6521)
+* Remove backslashes from template keymap (qmk#6548)
+* Add ATmega32U2 to mcu_selection.mk (qmk#6561)
+* Add a universal flash command for cli (qmk#6224)
+* Added keycodes for swapping and unswapping the Control and OS keys (qmk#6110)
+* Fixup Bootmagic code (qmk#6386)
+* AVR GPIO macro defines more readable (qmk#5937)
+* Relocate pca9555 driver to core (qmk#6563)
+* Align flashing behaviour of dfu-util (qmk#6578)
+* Add 'bootloadHID' flash target (qmk#5587)
+* Refactor `qmk compile-json` to `qmk compile` (qmk#6592)
+* Added OLED Display autoscroll during periods of OLED data inactivity (qmk#6546)
+* Fix Typo in :flash target for missing bootloader (qmk#6615)
+
+## 08-14-2019
 * Force EEPROM reset on flash (of new versions of firmwarm) (#147)
 * Fix EEConfig init timing issue on Planck EZ (#147)
 * Fix: Shutdown all LEDs before suspend (#148)
 * Set RGB Suspend to default (#149)
-* Fix Layer-Tap on some ARM boards
+* Fix Layer-Tap on some ARM boards (qmk#6143)
 
-# 08-08-2019
+## 08-08-2019
 * Fix RGB Matrix Cycle Left-Right Animation (qmk#6421)
 * Fix MATRIX_X_PINS_RIGHT ARM compilation (qmk#6395)
 * Add support for TAP_CODE_DELAY to Hold-Tap keys (#5400)
@@ -40,12 +96,10 @@
 * Add some defaults for ATmega32A to mcu_selection.mk (qmk#6253) 
 * Mask off TD() parameter properly (#6143)
 
-
-
-# 07-21-2019
+## 07-21-2019
 * Fix: align planck ez default tapping toggle with ergodox
 
-# 07-18-2019
+## 07-18-2019
 * Update Docker Util Script and Travis to use new base container
 * QMK CLI and JSON Keymap support (qmk#6176)
 * Fix compiling json files (qmk#6340)
@@ -67,15 +121,15 @@
 * Align ARM i2c_readReg with AVR (qmk#6314)
 * Allow Combo feature to be enabled/disabled live (qmk#6318)
 * Remove the need to specify `NUM_OF_ENCODERS` for the encoder feature (qmk#6328)
-# 07-16-2019
+## 07-16-2019
 * Chore: align mod-tap and mouse keys times with the ergodox ez
-# 07-15-2019
+## 07-15-2019
 * Display Firmware size percentage (qmk#6307)
 * Fixing effects to respect user SAT and VAL levels (qmk#6275)
 * Switching rgb_config_t to use HSV struct (qmk#5033)
-# 07-14-2019
+## 07-14-2019
 * Add GPLv3 Headers to AVR I2C files
-# 07-09-2019
+## 07-09-2019
 * Removed doubled lines in eager_pk.c
 * Use QUANTUM_LIB_SRC for i2c_master.c inclusion (qmk#5617)
 * Fix parentheses in macros, and in general clean up quantum.h (qmk#5021)
@@ -85,66 +139,66 @@
 * Add makefile rules to .editorconfig
 * Fix chibios so the dfu-suffix is only applied once. (qmk#6270)
 * Add copyright year placeholders to new keyboard script (qmk#6280)
-# 06-26-2019
+## 06-26-2019
 * Fix br abnt2 keymap compilation error
-# 06-23-2019
+## 06-23-2019
 * Properly enable RGB Matrix Sleep functionality
 * Planck EZ layout macro Refactor
 * Add fix for compilation error when I2C and encoder were both enabled for Split Keyboards
-# 06-21-2019
+## 06-21-2019
 * Fix swedish $ sign definition
-# 06-14-2019
+## 06-14-2019
 * Fixing OLED Driver for 128x64 displays (qmk#6085)
 * Add SH1106 OLED screen support (qmk#5787)
 * Copy AVR Teensy Loader flashing logic to ARM (qmk#6016)
 * Change avr-gcc@7 for MacOS installation script to v8
-# 06-05-2019
+## 06-05-2019
 * Fix Eager Per Key and Eager Per Row debouncing stuck keys
 * Add additional pins for Teensy 3.x and LC
 * Parameterize STM32 I2C pin modes and timing parameters. (qmk#5671)
 * Fix compiler error for ATSAM based keyboards
 * Move RGB typedef's into a unified location
 * upgrade gcc-arm-none-eabi from the default 5.4.1 to 6.3.1 due to ARM runtine issues
-# 06-03-2019
+## 06-03-2019
 * Overhaul of AutoShift feature (qmk#6067)
-# 05-29-2019
+## 05-29-2019
 * Fix TO() and DF() calling layer_state_set_[kb,user] twice (qmk#6003)
 * Fixing matrix_scan so it properly returns changed status
 * Add belgian layour for sendstring (qmk#6008)
-# 05-26-2019
+## 05-26-2019
 * Update templates to use proper debounce define
 * Add Solus support for Linux install script
-# 05-16-2019
+## 05-16-2019
 * Add RGB Light Effect Range functionality
-# 05-06-2019
+## 05-06-2019
 * More readable fix of Mousekeys issue
 * Changes to Split Common and OLED code
-# 05-10-2019
+## 05-10-2019
 * Split Common i2c Backlight fix
-# 05-17-2019
+## 05-17-2019
 * Add configurable delay to Audio Clicky feature
 * Make delay for Capslock in Hold-Tap functions configurable
-# 05-05-2019
+## 05-05-2019
 * New keycode macro (XP) for shifted character pairs using UNICODEMAP, and bugfixes/improvements
 * Add LINK_TIME_OPTIMIZATION_ENABLE to enable LTO and disable problematic features that cause LTO to fail
 * Fix issue with Space Cadet
-# 04-24-2019
+## 04-24-2019
 * fix LIB_SRC and QUANTUM_LIB_SRC for ARM
 * Add RGB Split fixes and RGB Names
-# 04-22-2019
+## 04-22-2019
 * Init RGB Matrix EEPROM when EEPROM range is defined
 * Make sure NOBITS is set on reset_key
 * Improve Mousekey constant speed mode
 * Add new reactive modes (wide, cross, nexus) for RGB Matrix
 * OLED Driver Features
 * Add Split RGB support
-# 04-18-2019
+## 04-18-2019
 * Fix Eager Per Row Debouncing bug
-# 04-16-2019
+## 04-16-2019
 * Fix logic for Combo feature (qmk#5610)
 * Fix info.json for Ergodox EZ
 * Add support for WS2812 based RGB Matrix
-# 04-12-2019
+## 04-12-2019
 * Add AltGr/RALT support to Send String (qmk#4046)
 * Port DIRECT_PINS from split_common/matrix.c to matrix.c (qmk#5091)
 * Enhancement for Eager debouncing (and Ergodox EZ host sleep fix) (qmk#5621)
