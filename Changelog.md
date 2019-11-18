@@ -1,10 +1,42 @@
+# To-Do
+* Un-clang-format usb_descriptor.h (#7216)
+  * Waiting on 7258, for simplicity
+
 # Pending
+11-04-2019
 * Preliminary Split ARM Stuff (qmk 6543, 6545, 6424, 7053)
 * ARM - Initial backlight support (qmk#6487)
 * rgblight_task logic fixes (qmk#7214)
 * Correct ARM STM32 I2C frequency. (qmk#7080)
 * Template Updates (qmk#7221)
 * Adds raw write function to the OLED driver (qmk#7237)
+
+11-17-2019
+* [Core] Add short form LTO_ENABLE (qmk#7259) 
+* Fixes #7256: USB descriptor to identify correctly as MIDI device. (qmk#7258)
+* [Core] Convert Dynamic Macro to a Core Feature (qmk#5948)
+* Set `git submodule update` depth to 50 (qmk#7269)
+* New and improved lock LED callbacks (qmk#7215)
+* ARM RGB
+  * ARM - ws2812 bitbang (qmk#7173)
+  * Support RGBLIGHT_SLEEP when ChibiOS boards suspend (qmk#7280)
+  * Remove force of debug on within rgblight - causes lockups waiting for hid_listen (qmk#7330)
+  * Unify RGB and RGBW commands (qmk#7297)
+  * Move Ergodox EZ RGB Light code to custom driver (qmk#7309)
+* Fix LAYER_STATE_8BIT compile issues (qmk#7304)
+* Fix chibios when mouse and nkro disabled (qmk#7312)
+* Add support for newer versions of clang-format, if installed (qmk#7346)
+* QMK CLI Improvements 
+* Update ARM GCC on macOS to 8.3 (qmk#7318) 
+* Fix shell.nix by pinning nixpkgs (qmk#6213)
+* VUSB Fixes
+  * Add support for configurable polling interval and power usage o… (qmk#7336)
+  * Set device version from config.h for V-USB boards (#7316)
+* [Core] Cleanup rules.mk for F303 keyboards (qmk#7306)
+* Fix the RGB_MATRIX_RAINBOW_PINWHEELS animation (qmk#7365)
+* Improvements to Solenoid feature (#7369)
+* Updated slave encoder sync to reduce dropped pulses (#7325)
+* 
 
 # Staging
 ## 11-04-2019
