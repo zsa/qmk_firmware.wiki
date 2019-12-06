@@ -38,7 +38,11 @@
 * Updated slave encoder sync to reduce dropped pulses (#7325)
 * 
 
-# Staging
+# Firmware v15
+
+## 12-06-2019
+* WebUSB support (zsa#222)
+
 ## 11-04-2019
 * Refactor ps2avrgb i2c ws2812 to core (qmk#7183)
 * Reduce duplication for ARM/AVR ws2812 RGB Matrix Driver (qmk#7180)
