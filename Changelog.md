@@ -32,7 +32,10 @@
   * Improve a number of things about how MILC operates (#7344)
   * Add flake8 to our test suite and fix all errors (#7379)
   * MILC: Add support for hidden subcommands (#7034)
-* Update ARM GCC on macOS to 8.3 (qmk#7318)
+* Update Installation Scripts
+  * Update ARM GCC on macOS to 8.3 (qmk#7318)
+  * Improve and streamline MSYS2 installation (#7232)
+  * Install bootloadHid as part of qmk_install (qmk#7463)
 * Fix shell.nix by pinning nixpkgs (qmk#6213)
 * VUSB Fixes
   * Add support for configurable polling interval and power usage o… (qmk#7336)
@@ -46,7 +49,6 @@
 * SEND_STRING Improvements
   * Add 4-character aliases for sendstring keycodes (#7409)
   * Send string keycode tweaks (#7471)
-* Improve and streamline MSYS2 installation (#7232)
 * Remove CR when computing BOOTLOADER_SIZE. (#7453)
 * IS31FL3733 Dirty page fix (#7079)
 * 
