@@ -12,7 +12,7 @@
 * Adds raw write function to the OLED driver (qmk#7237)
 
 11-17-2019
-* [Core] Add short form LTO_ENABLE (qmk#7259) 
+* [Core] Add short form LTO_ENABLE (qmk#7259)
 * Fixes #7256: USB descriptor to identify correctly as MIDI device. (qmk#7258)
 * [Core] Convert Dynamic Macro to a Core Feature (qmk#5948)
 * Set `git submodule update` depth to 50 (qmk#7269)
@@ -26,14 +26,13 @@
 * Fix LAYER_STATE_8BIT compile issues (qmk#7304)
 * Fix chibios when mouse and nkro disabled (qmk#7312)
 * Add support for newer versions of clang-format, if installed (qmk#7346)
-* QMK CLI Improvements 
+* QMK CLI Improvements
   * When checking program returncodes treat both 0 and 1 as installed
-  * Add cli convert subcommand, from raw KLE to JSON (qmk#6898) 
+  * Add cli convert subcommand, from raw KLE to JSON (qmk#6898)
   * Improve a number of things about how MILC operates (#7344)
   * Add flake8 to our test suite and fix all errors (#7379)
   * MILC: Add support for hidden subcommands (#7034)
-
-* Update ARM GCC on macOS to 8.3 (qmk#7318) 
+* Update ARM GCC on macOS to 8.3 (qmk#7318)
 * Fix shell.nix by pinning nixpkgs (qmk#6213)
 * VUSB Fixes
   * Add support for configurable polling interval and power usage o… (qmk#7336)
