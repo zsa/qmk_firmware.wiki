@@ -27,6 +27,12 @@
 * Fix chibios when mouse and nkro disabled (qmk#7312)
 * Add support for newer versions of clang-format, if installed (qmk#7346)
 * QMK CLI Improvements 
+  * When checking program returncodes treat both 0 and 1 as installed
+  * Add cli convert subcommand, from raw KLE to JSON (qmk#6898) 
+  * Improve a number of things about how MILC operates (#7344)
+  * Add flake8 to our test suite and fix all errors (#7379)
+  * MILC: Add support for hidden subcommands (#7034)
+
 * Update ARM GCC on macOS to 8.3 (qmk#7318) 
 * Fix shell.nix by pinning nixpkgs (qmk#6213)
 * VUSB Fixes
@@ -35,7 +41,15 @@
 * [Core] Cleanup rules.mk for F303 keyboards (qmk#7306)
 * Fix the RGB_MATRIX_RAINBOW_PINWHEELS animation (qmk#7365)
 * Improvements to Solenoid feature (#7369)
-* Updated slave encoder sync to reduce dropped pulses (#7325)
+
+12-09-2019
+
+* SEND_STRING Improvements
+  * Add 4-character aliases for sendstring keycodes (#7409)
+  * Send string keycode tweaks (#7471)
+* Improve and streamline MSYS2 installation (#7232)
+* Remove CR when computing BOOTLOADER_SIZE. (#7453)
+* IS31FL3733 Dirty page fix (#7079)
 * 
 
 # Firmware v15
