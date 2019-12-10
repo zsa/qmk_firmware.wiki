@@ -59,7 +59,7 @@
   * Add shift-to-invert to remaining directional RGB_* keycode pairs (#7484)
   * Relocate magic keycode processing (qmk#7512)
   * Fix breathing toggle when rgb is disabled (#7550)
-
+  * Add short aliases for Magic keycodes (#7541)
 
 # Firmware v15
 
