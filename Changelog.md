@@ -8,7 +8,6 @@
 11-04-2019
 * Preliminary Split ARM Stuff (qmk 6543, 6545, 6424, 7053)
   * Disable usb on slave half to resolve random 'lockup' (#7649)
-
 * ARM - Initial backlight support (qmk#6487)
 * rgblight_task logic fixes (qmk#7214)
 * Correct ARM STM32 I2C frequency. (qmk#7080)
@@ -28,6 +27,7 @@
   * Remove force of debug on within rgblight - causes lockups waiting for hid_listen (qmk#7330)
   * Unify RGB and RGBW commands (qmk#7297)
   * Move Ergodox EZ RGB Light code to custom driver (qmk#7309)
+  * SPI DMA based RGB Underglow for STM32 (#7674)
 * Fix LAYER_STATE_8BIT compile issues (qmk#7304)
 * Fix chibios when mouse and nkro disabled (qmk#7312)
 * Add support for newer versions of clang-format, if installed (qmk#7346)
