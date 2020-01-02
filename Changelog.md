@@ -1,15 +1,20 @@
 # To-Do
 * Un-clang-format usb_descriptor.h (#7216)
   * Waiting on 7258, for simplicity
+* Add central location for ChibiOS defines (#7542)
+  * waiting on backlight, and other i2c PRs
 
 # Pending
 11-04-2019
 * Preliminary Split ARM Stuff (qmk 6543, 6545, 6424, 7053)
+  * Disable usb on slave half to resolve random 'lockup' (#7649)
+
 * ARM - Initial backlight support (qmk#6487)
 * rgblight_task logic fixes (qmk#7214)
 * Correct ARM STM32 I2C frequency. (qmk#7080)
 * Template Updates (qmk#7221)
 * Adds raw write function to the OLED driver (qmk#7237)
+  * Add backwards compatibility for oled_write_raw_P on ARM
 
 11-17-2019
 * [Core] Add short form LTO_ENABLE (qmk#7259)
@@ -60,6 +65,19 @@
   * Relocate magic keycode processing (qmk#7512)
   * Fix breathing toggle when rgb is disabled (#7550)
   * Add short aliases for Magic keycodes (#7541)
+  * Fix FORCE_NKRO handling (#7601)
+
+01/02/2020
+* Use `clock_prescale_set()` from avr-libc (#7540)
+* Remove mbed files (#7605)
+* fixed I2C driver support for stm32f4 (#7526)
+* core: Fix build config in protocol.mk (#7620)
+* Fix ChibiOS USB config for chips which support OTGv1 (#7564)
+* remove SERIAL_SOFT_DEBUG macro (#7625)
+* core: Fix variable init and header include (#7626)
+* [Core] Optimize matrix processing (#7621)
+* Add rules.mk defaults for f103,f072,f042 (#7704)
+
 
 # Firmware v15
 
