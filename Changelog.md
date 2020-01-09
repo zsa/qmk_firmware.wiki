@@ -4,8 +4,9 @@
 * Add central location for ChibiOS defines (#7542)
   * waiting on backlight, and other i2c PRs
 
-# Pending
-11-04-2019
+# Firmware 16
+
+## 11-04-2019
 * Preliminary Split ARM Stuff (qmk 6543, 6545, 6424, 7053)
   * Disable usb on slave half to resolve random 'lockup' (#7649)
 * ARM - Initial backlight support (qmk#6487)
@@ -15,7 +16,7 @@
 * Adds raw write function to the OLED driver (qmk#7237)
   * Add backwards compatibility for oled_write_raw_P on ARM
 
-11-17-2019
+## 11-17-2019
 * [Core] Add short form LTO_ENABLE (qmk#7259)
 * Fixes #7256: USB descriptor to identify correctly as MIDI device. (qmk#7258)
 * [Core] Convert Dynamic Macro to a Core Feature (qmk#5948)
@@ -51,7 +52,7 @@
 * Fix the RGB_MATRIX_RAINBOW_PINWHEELS animation (qmk#7365)
 * Improvements to Solenoid feature (#7369)
 
-12-09-2019
+## 12-09-2019
 
 * SEND_STRING Improvements
   * Add 4-character aliases for sendstring keycodes (#7409)
@@ -67,7 +68,7 @@
   * Add short aliases for Magic keycodes (#7541)
   * Fix FORCE_NKRO handling (#7601)
 
-01/02/2020
+## 01/02/2020
 * Use `clock_prescale_set()` from avr-libc (#7540)
 * Remove mbed files (#7605)
 * fixed I2C driver support for stm32f4 (#7526)
