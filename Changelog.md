@@ -4,6 +4,14 @@
 * Add central location for ChibiOS defines (#7542)
   * waiting on backlight, and other i2c PRs
 
+# Pending 
+
+## 02-04-2020
+* Move some common matrix code to a common location (#7699) 
+* Migrate more custom matrix 'lite' code to core (#7863)
+* Fix CUSTOM_MATRIX lite matrix_scan return code (#7908)
+
+
 # Firmware 16
 
 ## 11-04-2019
