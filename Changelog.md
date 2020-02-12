@@ -1,16 +1,76 @@
 # To-Do
-* Un-clang-format usb_descriptor.h (#7216)
-  * Waiting on 7258, for simplicity
-* Add central location for ChibiOS defines (#7542)
-  * waiting on backlight, and other i2c PRs
+* Run clang-format manually to fix recently changed files (#7934)
+  * waiting until VIA PR is merged. 
+* Add VIA support for QMK backlight, QMK RGBLight #7911
+  * waiting on various PRs to land first. 
+  * Include `e3d59a72f9c5a462066439bb5396484bd39ab739` (note to me)
 
 # Pending 
 
 ## 02-04-2020
-* Move some common matrix code to a common location (#7699) 
-* Migrate more custom matrix 'lite' code to core (#7863)
-* Fix CUSTOM_MATRIX lite matrix_scan return code (#7908)
+* Matrix Lite
+  * Move some common matrix code to a common location (#7699) 
+  * Migrate more custom matrix 'lite' code to core (#7863)
+  * Fix CUSTOM_MATRIX lite matrix_scan return code (#7908)
 
+## 02-11-2020
+* RGB matrix effect - left-right gradient (#7742)
+* Per Key Implementation
+  * Add per-key IGNORE_MOD_TAP_INTERRUPT feature (#7838)
+  * Cleanup check for PERMISSIVE_HOLD (qmk#7861)
+  * Implement and document TAPPING_FORCE_HOLD_PER_KEY (qmk#7859)
+* CLI Improvements
+  * CLI: Rework ModemManager check and add udev check 
+  * MILC: Fix/complete attribute heritance
+  * Fix commandline arg merging, small improvements
+  * Fix attribute heritance for long commands. 
+  * Align cformat rules with current CI implementation (#7936)
+  * Beef up how `qmk doctor` works. (#7375)
+  * Qmk doctor os check to support newer msys2/w10 installations (#8031) 
+  * Improve the functionality of qmk.questions (#8020)
+  * Add QMK Compile Context Sensitivity (#6884)
+  * CI: Add workflow for CLI testing (#7357)
+  * Update the flash cli command to use the user config (#8125)
+  * use replace() over rename() to have cross-platform overwriting (#8148)
+* Fixes to ChibiOS endpoint code
+  * Fix KEYBOARD_SHARED_EP on ChibiOS (#7860)
+  * Fix lock LEDs for ChibiOS when using shared endpoints (#7877)
+  * Fix printf buffer overflow when cols>16 (#7998)
+  * Fix unaligned access with LTO (#7801)
+  * format code according to conventions [skip ci]
+* Relocate common backlight functionally (#7273)
+* chibios/usb_main: re-check USB status in send_keyboard after sleeping the thread (#7784)
+* Add ws2812 driver type define (#7888)
+* Remove `KEYMAP_SECTION_ENABLE` (#7882)
+* Configuration values for starting HSV and speed (#7740)
+* Move rgblight and backlight task to common location (#7733)
+* Enforce definition of `DIODE_DIRECTION` for non-custom matrix boards (#7915)
+* Un-clang-format usb_descriptor.h (#7216)
+* Add central location for ChibiOS defines (#7542)
+* Remove tmk_core gitignore and gitmodules (#7939)
+* VIA Configurator Refactor (#7268) 
+* Fix edge case with Steno and Virtual Serial (#7921)
+* Add additional fixes to EEPROM driver selection (#7274)
+* Ensure setPinInput actually sets input high-Z (#6237)
+* Fix boards which were overriding backlight without setting custom (#7970)
+* Create central board for bluepill
+* Split Code Changes
+  * Update split serial code to use driver pattern (qmk#7990)
+  * Remove compilation of i2c for arm split
+* Ensure setPinInput actually sets input high-Z (#6237) 
+* Update linux installation script (#7897)
+* Improve VIRTSER performance (#7528)
+* Fix misunderstanding of CPPFLAGS and CXXFLAGS
+* Add thread safety around i2c_master for ChibiOS/ARM
+* Fix timer_elapsed() overflow issue  ChibiOS boards (#7595)
+* Update dirty submodule make message (#8065)
+* Dedupe extrakey report struct and send functions in V-USB & LUFA (#7993)
+* Relocate grave keycode processing (#8082)
+* Reduce SPLIT_USB_TIMEOUT by 500ms (#7637)
+* Use function for KEYCODE2xxx routines instead of macro (#8101)
+* Remove PJRC USB stack
+* Compile error if ONESHOT_TIMEOUT defined but oneshot disabled (#8100)
+* 
 
 # Firmware 16
 
