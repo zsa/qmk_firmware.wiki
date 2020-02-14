@@ -1,11 +1,11 @@
 # To-Do
-* Run clang-format manually to fix recently changed files (#7934)
-  * waiting until VIA PR is merged. 
-* Add VIA support for QMK backlight, QMK RGBLight #7911
-  * waiting on various PRs to land first. 
-  * Include `e3d59a72f9c5a462066439bb5396484bd39ab739` (note to me)
 
-# Pending 
+# Pending
+## 02-14-2020
+* Run clang-format manually to fix recently changed files (#7934)
+* Add VIA support for QMK backlight, QMK RGBLight #7911
+
+# Staging 
 
 ## 02-04-2020
 * Matrix Lite
