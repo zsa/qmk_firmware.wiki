@@ -5,6 +5,36 @@
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
 
+# Staging
+
+* Send String Improvements
+  * Add Turkish keymap aliases and sendstring LUT (qmk#7676)
+  * Add Danish keymap and sendstring LUT (qmk#8218)
+  * Add mouse support to SEND_STRING (qmk#8223)
+  * A proper `send_string()` for the Unicode feature (qmk#8155)
+  * `send_unicode_string()`: Add support for code points > 0xFFFF (qmk#8236)
+  * Add support for delays in send_string. (qmk#8244)
+  * Reduce PROGMEM usage for sendstring LUT (qmk#8109) …
+  * Update Hungarian keymap and add sendstring LUT (qmk#8220)
+  * Update Norwegian keymap and add sendstring LUT (qmk#8300)
+  * Update Dvorak, Colemak and Workman keycode aliases (qmk#8217) …
+  * Update Spanish keymap and sendstring LUT (qmk#8364)
+  * Update Swedish keymap and add sendstring LUT (qmk#8365)
+  * Add Portuguese keymap and sendstring lookup tables (qmk#8390) …
+  * Update Plover keymap (qmk#8405)
+  * Update Norman keymap and sendstring LUT (qmk#8404)
+  * Update Slovenian keymap and add sendstring LUT (qmk#8350)
+  * Update Belgian keymap and sendstring LUT (qmk#8349)
+  * Update Brazilian keymap and add sendstring LUT (qmk#8435)
+  * Update French keymap and sendstring LUT (qmk#8436)
+  * Update German keymap and sendstring LUT (qmk#8437)
+  * Update Italian keymap and add sendstring LUT (qmk#8438)
+  * Update UK keymap and sendstring LUT (qmk#8458)
+  * Update Programmer Dvorak keymap and add sendstring LUT (qmk#8456)
+  * Fix missing deprecated keycodes for keymap_swedish (qmk#848)
+
+
+
 # Firmware 17 
 
 ## 02-04-2020
