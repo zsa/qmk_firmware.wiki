@@ -5,7 +5,7 @@
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
 
-# Staging
+# Pending
 
 * Send String Improvements
   * Add Turkish keymap aliases and sendstring LUT (qmk#7676)
@@ -33,6 +33,9 @@
   * Update Programmer Dvorak keymap and add sendstring LUT (qmk#8456)
   * Fix missing deprecated keycodes for keymap_swedish (qmk#848)
 
+# Staging
+
+* Align VUSB HID descriptors with LUFA/ChibiOS (#7675)
 
 
 # Firmware 17 
