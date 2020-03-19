@@ -5,7 +5,7 @@
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
 
-# Staging 
+# Firmware 17 
 
 ## 02-04-2020
 * Matrix Lite
