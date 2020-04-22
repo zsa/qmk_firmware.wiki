@@ -5,7 +5,27 @@
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
 
-# Pending
+* Align VUSB HID descriptors with LUFA/ChibiOS (#7675)
+* Align ATSAM HID descriptors with LUFA/ChibiOS (#7651)
+* Remove entries for Minidox eep files from gitignore (#8077)
+* CLI: add support for list_keymaps (#6978)
+* Convert f072 backlight build error to message (#8177)
+* Fix os detection in OSX python 3.8 (#8187)
+* Use pathlib everywhere we can (#7872)
+* dynamic keymap sanity check (#8181)
+* Made windows driver installation accept y as All to allow CI (#8189)
+* Allow 30us matrix delay to be keyboard/user overridable (#8216)
+* Add Arm Teensys to mcu_selection.mk (#8026)
+* uart.c fix from TMK (#7628)
+* Fix QWIIC OLED for AVR (#7769) 
+* Update main.c (#8198)
+* New functionality for cformat (qmk#7893)
+* Improvements to extrakey HID descriptors (qmk#8156)
+* Split - Avoid race condition during matrix_init_quantum (qmk#8235)
+* New feature: PERMISSIVE_HOLD_PER_KEY (qmk#7994)
+* Unconditionally enable ChibiOS syscalls (qmk#8268) 
+* Feb 2020 Breaking Changes
+
 
 * Send String Improvements
   * Add Turkish keymap aliases and sendstring LUT (qmk#7676)
@@ -34,9 +54,6 @@
   * Fix missing deprecated keycodes for keymap_swedish (qmk#848)
 
 # Staging
-
-* Align VUSB HID descriptors with LUFA/ChibiOS (#7675)
-
 
 # Firmware 17 
 
@@ -103,7 +120,6 @@
 * Use function for KEYCODE2xxx routines instead of macro (#8101)
 * Remove PJRC USB stack
 * Compile error if ONESHOT_TIMEOUT defined but oneshot disabled (#8100)
-* 
 
 # Firmware 16
 
