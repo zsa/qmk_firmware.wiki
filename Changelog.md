@@ -4,7 +4,6 @@
 ## 02-14-2020
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
-
 * Align VUSB HID descriptors with LUFA/ChibiOS (#7675)
 * Align ATSAM HID descriptors with LUFA/ChibiOS (#7651)
 * Remove entries for Minidox eep files from gitignore (#8077)
@@ -26,7 +25,7 @@
 * Unconditionally enable ChibiOS syscalls (qmk#8268) 
 * Feb 2020 Breaking Changes
 
-
+# Send String
 * Send String Improvements
   * Add Turkish keymap aliases and sendstring LUT (qmk#7676)
   * Add Danish keymap and sendstring LUT (qmk#8218)
