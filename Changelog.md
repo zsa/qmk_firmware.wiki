@@ -115,7 +115,15 @@
 * Move everything to Python 3.6 (#8835)
 * kle2json: fix invocation error
 * kle2info: trim down x and y output
-*
+* Allow some usbconfig.h overrides at the keyboard level (#8647)
+* Add SPI master for ChibiOS/ARM. (#8779)
+* Convert clipping variables in rgblight.c to a structure (#7720)
+* add 'togglePin' convenience function (#8734)
+* QMK-ify some GPIO macros (#8315)
+* Provide a mechanism for split keyboards to process key press on both halves (#9001)
+* Add some usages needed for ChromeOS hosts (#8996)
+* Initial vusb console support (#8559)
+* Remove Bluefruit protocol (#9008)
  
 
 
@@ -169,7 +177,7 @@ Added Workman ZXCVM variation (#8686)
 Update Swiss French/German keymaps and add sendstring LUTs (#8689)
 Update French and German macOS keymaps and add sendstring LUTs (#8700)
 Add dvorak's spanish variant to quantum/keymap_extras (#8732)
-
+Add Romanian keymap and sendstring LUT (#8852)
 
 
 # Firmware 17 
