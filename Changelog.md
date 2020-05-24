@@ -53,7 +53,31 @@
 * Decouple mouse cursor and mouse wheel in accelerated mode (#6685)
 * Fix pressing two keys with the same keycode but different modifiers (#2710)
 * Add decorators for determining keyboard and keymap based on current directory (#8191)
-
+* Remove pro_micro.h (#8374)
+* Adding OLED scroll setup functions (#8386)
+* msys2_install.sh: wrap requirements.txt in quotes (#8424)
+* Remove unnecessary import of rgblight.h in tmk_core/protocol/*/*.c (#8432)
+* ARM - ADC cleanup (#8385)
+* Remove qmk archive generation (#8462)
+* CLI: Hide json-keymap subcommand, as it's been deprecated.
+* Remove ACT_COMMAND (#8487)
+* Tidy up report.h (#8486)
+* Fix formatting for report.h (#8512)
+* Add support for Bootmagic lite when using SPLIT_HAND_PIN (#8347)
+* Remove BOOTLOADER_SIZE stuff from template (#8516)
+* Align some ChibiOS build logic (#8461)
+* Add Word Per Minute calculation feature (#8054)
+* Variable combo (#8120)
+* Add Post Processing to process_record (#4892)
+* Add RawHID support to ATSAM (Massdrop boards) (#8530)
+* V-USB: Use manufacturer and product strings from config.h (#7797)
+* Enable SLEEP_LED on ATmega32A (#8531)
+* V-USB: Use structs for USB descriptors (#8572)
+* fixed problem with implicit declaration in quantum/rgblight.c (#8406)
+* CLI: More MSYS2 fixes (#8577)
+* add hid_raw feature to VUSB (#8380)
+* Added USSR anthem. (#8588)
+*
 
 
 # Send String
@@ -82,6 +106,22 @@
   * Update UK keymap and sendstring LUT (qmk#8458)
   * Update Programmer Dvorak keymap and add sendstring LUT (qmk#8456)
   * Fix missing deprecated keycodes for keymap_swedish (qmk#848)
+  * Update JIS keymap and sendstring LUT (#8457)
+  * Add Finnish keymap and sendstring LUT (qmk#8495)
+  * Add Icelandic keymap and sendstring LUT (qmk#8494)
+  * Add US International keymap (qmk#8493)
+  * Add Czech keymap (qmk#8526)
+  * Add Irish keymap (qmk#8528)
+  * Add Croatian keymap (#8525)
+  * Add Estonian keymap (#8527)
+  * Fix IT_APOS backward compatibility define in keymap_italian.h (#8565)
+  * Add Latvian keymap and sendstring LUT (#8563)
+Add Lithuanian keymap and sendstring LUT (#8562)
+Add Serbian keymaps and sendstring LUT (#8560)
+Add Slovak keymap and sendstring LUT (#8561)
+Add Russian keymap
+
+
 
 # Staging
 
