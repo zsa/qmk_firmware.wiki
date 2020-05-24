@@ -98,7 +98,26 @@
 * Fix compile issues related to NO_ACTION_MACRO/FUNCTION and LTO_ENABLE (#8663)
 * Add PS2_MOUSE_ROTATE to compensate for device orientation (#8650)
 * Various fixes to how timer differences are calculated (#8585)
-* 
+* quantum/debounce: Added sym_pk debounce algorithm (#8587)
+* Upgrade gcc version/tweak package installs in Gentoo installation (#8757)
+* Fix bug with layer caching in get_event_keycode (#8693)
+* Add *OPT aliases for *ALT keycodes and macros (#8714)
+* Bugfix for quantum/dip_switch.c (#8731)
+* Add support for hardware and board initialisation overrides. (#8330)
+* Fix AVR SPI parameter configuration, remove timeouts due to sync protocol. (#8775)
+* CLI: Invoke gmake on FreeBSD when using `qmk compile`.
+* CLI: Use `shutil.which` to detect gmake, instead of OS check.
+* Miscellaneous stuff: remove clang-complete and autocomplete.sh, fix some rules.mk comments (#8784)
+* MILC: Fix setting config values for store_true and store_false (#8813)
+* Remove old setup scripts (#8811)
+* Remove Atmel FLIP from install scripts and documentation (#8822)
+* Load keymap-level rules.mk when compiling keymap.json (#8841)
+* Move everything to Python 3.6 (#8835)
+* kle2json: fix invocation error
+* kle2info: trim down x and y output
+*
+ 
+
 
 # Send String
 * Send String Improvements
@@ -146,11 +165,12 @@ Add Greek keymap (#8636)
 Update Italian macOS keymaps and add sendstring LUTs
 Small corrections to Belgian, Serbian and Slovenian keymaps
 Update BÉPO keymap and sendstring LUT
+Added Workman ZXCVM variation (#8686)
+Update Swiss French/German keymaps and add sendstring LUTs (#8689)
+Update French and German macOS keymaps and add sendstring LUTs (#8700)
+Add dvorak's spanish variant to quantum/keymap_extras (#8732)
 
 
-
-
-# Staging
 
 # Firmware 17 
 
