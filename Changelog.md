@@ -77,7 +77,26 @@
 * CLI: More MSYS2 fixes (#8577)
 * add hid_raw feature to VUSB (#8380)
 * Added USSR anthem. (#8588)
-*
+* Rename UC_OSX (and related constants) to UC_MAC (#8589)
+* Migrate :program logic to :flash (#8631)
+* Miscellaneous cleanups (#8639)
+* Updated V-USB template to allow usbFunctionWriteOut (#8634)
+* Strip out features to allow minimum firmware sizes (#8645)
+* Fix `pgm_read_ptr()` define for ARM (#8658)
+* Fix AVR ws2812 when ADDRESS_BASE is non zero (#8646)
+* Initial support for ATtiny85 (#8632)
+* Fixes #8541 by getting version from -dumpversion then --version as fallback
+* Use version_arg in ESSENTIAL_BINARIES dict
+* Fix saving output from avrdude and dfu-programmer
+* minor tweaks
+* V-USB remote wakeup (#7627)
+* Doctor: Add avrdude/dfu-util/dfu-programmer version printing (#8678)
+* V-USB: Remove some stuff from usbconfig.h that should not be configur…
+* Correctly handle json keymaps with ANY()
+* spi_master for AVR (#8299)
+* Use milc for config check, requirements fixes
+* 
+
 
 
 # Send String
@@ -120,6 +139,13 @@ Add Lithuanian keymap and sendstring LUT (#8562)
 Add Serbian keymaps and sendstring LUT (#8560)
 Add Slovak keymap and sendstring LUT (#8561)
 Add Russian keymap
+Add Korean keymap (#8635)
+Add Polish keymap (#8637)
+Add Greek keymap (#8636)
+Update Italian macOS keymaps and add sendstring LUTs
+Small corrections to Belgian, Serbian and Slovenian keymaps
+Update BÉPO keymap and sendstring LUT
+
 
 
 
