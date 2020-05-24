@@ -23,7 +23,38 @@
 * Split - Avoid race condition during matrix_init_quantum (qmk#8235)
 * New feature: PERMISSIVE_HOLD_PER_KEY (qmk#7994)
 * Unconditionally enable ChibiOS syscalls (qmk#8268) 
-* Feb 2020 Breaking Changes
+* Feb 2020 Breaking Changes (qmk#8064)
+
+## 05-22-2020
+* Use nano specs (#8270)
+* Allow for ChibiOS 20.x (master), as well as enabling ChibiOS-Contrib HAL (qmk#8272)
+* Track master branches for lib/chibios, lib/chibios-contrib, lib/ugfx. (qmk#8273)
+* PWM DMA based RGB Underglow for STM32 (#7928)
+* Clean up includes for glcdfont headers (#7745)
+* Remove duplicate BRTG case (#8277)
+* Fix recent clang-format breaking quantum.c (#8282)
+* Short term fix for conflicting types for 'tfp_printf' (#8157)
+* Prune out pure software pwm && custom driver && remove wrapping BACKLIGHT_PIN (#8041)
+* Add f401 and f411 blackpill examples (#7930)
+* Refactor more backlight to a common location (#8292)
+* Fix typo in uart.c backport and add 32A "support" (#8219)
+* Fix up Arm builds with nix-shell. (#8312)
+* Buffer based OLED panning, write byte to buffer at arbitrary index (#8055)
+* Remove unused LED_BREATHING_TABLE (#8332)
+* Backlight - Carve out a better location for private driver functionality (#8329)
+* Add gcc version detection to qmk doctor (#8338)
+* Refactor rgblight_reconfig.h (#7773)
+* Fix layer debug calls (#8370)
+* Feature: RGBLight layers (#7768)
+* Rename qmk json-keymap to qmk json2c (#8372)
+* Add ADC support for STM32F3 and STM32F0 devices (#7681)
+* Add support for STM32L0/L1 onboard EEPROM. (#8002)
+* use qmk.path.normpath to locate the output file. (#8401)
+* Decouple mouse cursor and mouse wheel in accelerated mode (#6685)
+* Fix pressing two keys with the same keycode but different modifiers (#2710)
+* Add decorators for determining keyboard and keymap based on current directory (#8191)
+
+
 
 # Send String
 * Send String Improvements
@@ -33,13 +64,13 @@
   * A proper `send_string()` for the Unicode feature (qmk#8155)
   * `send_unicode_string()`: Add support for code points > 0xFFFF (qmk#8236)
   * Add support for delays in send_string. (qmk#8244)
-  * Reduce PROGMEM usage for sendstring LUT (qmk#8109) …
+  * Reduce PROGMEM usage for sendstring LUT (qmk#8109)
   * Update Hungarian keymap and add sendstring LUT (qmk#8220)
   * Update Norwegian keymap and add sendstring LUT (qmk#8300)
-  * Update Dvorak, Colemak and Workman keycode aliases (qmk#8217) …
+  * Update Dvorak, Colemak and Workman keycode aliases (qmk#8217)
   * Update Spanish keymap and sendstring LUT (qmk#8364)
   * Update Swedish keymap and add sendstring LUT (qmk#8365)
-  * Add Portuguese keymap and sendstring lookup tables (qmk#8390) …
+  * Add Portuguese keymap and sendstring lookup tables (qmk#8390)
   * Update Plover keymap (qmk#8405)
   * Update Norman keymap and sendstring LUT (qmk#8404)
   * Update Slovenian keymap and add sendstring LUT (qmk#8350)
