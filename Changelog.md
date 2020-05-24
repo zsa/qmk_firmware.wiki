@@ -124,7 +124,38 @@
 * Add some usages needed for ChromeOS hosts (#8996)
 * Initial vusb console support (#8559)
 * Remove Bluefruit protocol (#9008)
- 
+* Fix bug in UC_RMOD, add shift and audio support for UC_MOD/UC_RMOD(#8674
+* Add ability to blink lighting layer for a specified duration (#8760)
+* New RGB Lighting effect: Twinkle (#8887)
+* Improve security of avrdude by eliminating the use of well-known names
+* Fix off by one error with oled_write_raw_P (#9045)
+* Optimization for scanning less layers. (#8311)
+* Allow expanding from 8 to 32 RGB Lighting Layers (#8941)
+* One shot support for swap hands (#8590)
+* V-USB Interface reorder (#9090)
+* avoid 'Entering|Leaving directory' messages (#9061)
+* CLI: Tune doctor's udev rule checking to match #8750
+* Adding unit tests for list-keymaps command (#7711)
+* Add query functions for RGB Light and RGB Matrix (#8960)
+* Add SPI 25xx EEPROM support. (#8780)
+* Reorder logic within common_features.mk (#8517)
+* Streamline the macos install process
+* Disable Mousekey Command interface when Constant speed is enabled (#7017)
+* MSYS2 install: bodge out avrdude package installation for USBaspLoader
+* CLI: Improve experience when running `qmk setup` on FreeBSD. (#8798)
+* Fix ChibiOS FPU build logic (#9132)
+* Fix submodule check (#9155)
+* Allow for overriding RAW endpoint usage page and ID. (#8834)
+* Use LUFA funcs for split_util (#8594)
+* Slight speed increases for matrix scanning (#9150)
+* ARM split - Add uart half duplex transport support (#7987)
+* Initial arm serial partially based on old lets split code (#7072)
+* Remove broken example from Makefile (#9159)
+* CLI: Rework submodule checking (#9162)
+* Fix build. (#9163)
+
+
+
 
 
 # Send String
