@@ -95,9 +95,10 @@
 * Correctly handle json keymaps with ANY()
 * spi_master for AVR (#8299)
 * Use milc for config check, requirements fixes
+* Fix compile issues related to NO_ACTION_MACRO/FUNCTION and LTO_ENABLE (#8663)
+* Add PS2_MOUSE_ROTATE to compensate for device orientation (#8650)
+* Various fixes to how timer differences are calculated (#8585)
 * 
-
-
 
 # Send String
 * Send String Improvements
