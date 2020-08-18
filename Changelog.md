@@ -1,6 +1,7 @@
 # To-Do
 
-# Pending
+# Firmware 18
+
 ## 02-14-2020
 * Run clang-format manually to fix recently changed files (#7934)
 * Add VIA support for QMK backlight, QMK RGBLight #7911
@@ -212,7 +213,8 @@
 * Add Indicator flag for RGB Matrix (#9933)
 * [Bug] Fix Swap Hands bug introduced by OSH (#9968)
 
-
+# 08-12-2020
+* Set defaults for Mousekey Wheel movement (#303)
 
 
 # Send String
