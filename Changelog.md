@@ -213,7 +213,7 @@
 * Add Indicator flag for RGB Matrix (#9933)
 * [Bug] Fix Swap Hands bug introduced by OSH (#9968)
 
-# 08-12-2020
+## 08-12-2020
 * Set defaults for Mousekey Wheel movement (#303)
 
 
