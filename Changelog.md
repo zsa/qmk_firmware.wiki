@@ -32,6 +32,35 @@
 * Fix joystick compile issues (#9949)
 * Fix Czech keycodes (#9987)
 * Add `st-flash` flash target (#9964)
+* Add ability to dump all makefile variables for the specified target. (#8256)
+* #define AUTO_SHIFT_SETUP (#8441)
+* ARM backlight - timer implementation (#8291)
+* Remove f072 backlight warning (#10040)
+* Remove unused CORTEX_VTOR_INIT (#10053)
+* Update vusb to match 3rd endpoint. (#9020)
+* More Bluetooth refactoring (#9905)
+* Better handle LTO_ENABLE (#9832)
+* Add a method to read the OLED display buffer from user space (#8777)
+* Kiibohd bootloader, take 2 (#10129)
+* Define STM32_DMA_REQUIRED when using DMA-based WS2812 driver on STM32. (#10127)
+* Fix DMA stream ID calculation in ws2812_pwm (#10008)
+* Remove support for Adafruit EZ-Key (#10103)
+* K-Type refactor (#9864)
+* Allow joysticks to be used without analog pins (#10169)
+* format code according to conventions [skip ci]
+* Fixed Spanish keymap extra ES_DIAE symbol (#10211)
+* Update ISSI3741 (#9912)
+* quantum/debounce: rename debouncing algorithms (#9564)
+* Use the force when flashing with dfu-programmer (#10070)
+* [fix] dfu-programmer <0.7 doesn't support --force flag (#10292)
+* [Core] DYNAMIC_KEYMAP_EEPROM_MAX_ADDR check (#10315)
+* Output an error message if LINK_TIME_OPTIMIZATION_ENABLE is set but LTO_ENABLE is not (#10217)
+* Convert ErgoDox EZ to Matrix Lite (qmk#10189)
+* [Keyboard] Update to ZSA Boards (qmk#10119)
+
+
+
+
 
 
 
