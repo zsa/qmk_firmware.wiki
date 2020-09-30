@@ -1,4 +1,39 @@
-# To-Do
+# Firmware 19
+
+## 2020-09-30
+* Add Kiibohd bootloader type to bootloader.mk (#9908)
+* MSYS2: install packages for dfu-programmer, dfu-util, teensy-loader-cli (#10007)
+* Issue 9942: Add LSA, RSA, RCS, LSA_T, RSA_T, and RCS_T (#9943)
+* MSYS2: install packages for AVR toolchain (#10078)
+* Compiler warning when using WS2812 (#9955)
+* Add noeeprom speed function for RGBLIGHT (#9706)
+* Fix ChibiOS backlight not turning off on suspend (#10114)
+* Remove iWRAP protocol (#9284)
+* Initial work for consolidation of ChibiOS platform files (#8327)
+* Various tidyups for USB descriptor code (#9005)
+* Convert `CONSUMER2BLUEFRUIT()` and `CONSUMER2RN42()` macros to static inline functions (#9055)
+* Additional cleanups for V-USB code (#9310)
+* Remove inclusion of adafruit_ble.h from ssd1306.c (#9355)
+* Don't compile outputselect.c if Bluetooth is disabled (#9356)
+* Change analogRead calls to analogReadPin (#9023)
+* Add support for DMAMUX-capable MCU configuration with WS2812 PWM driver. (#9471)
+* F303/Proton-C migration. (#9315)
+* Fix the mousekey scrolling (#9174) 
+* Add dual-bank STM32 bootloader support, given GPIO toggle on BOOT0 to charge RC circuit. (#8778)
+* Bigger combo index (#9318)
+* Re-fix the STM32 dual-bank bootloader stuff. (#9738)
+* Disable NKRO on V-USB controllers (#9054)
+* Update features to use Custom Tapping Term when appropriate (#6259)
+* Hid joystick interface (#4226)
+* Tweak the Christmas animation effect to be less harsh on the eyes (#7648)
+* Initialize Layer State on startup (#8318)
+* Add support for hsv->rgb conversion without using CIE curve. (#9856)
+* Noeeprom functions for rgb_matrix (#9487)
+* Fix joystick compile issues (#9949)
+* Fix Czech keycodes (#9987)
+* Add `st-flash` flash target (#9964)
+
+
 
 # Firmware 18
 
