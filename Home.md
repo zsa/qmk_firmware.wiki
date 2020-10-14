@@ -1,11 +1,11 @@
 Welcome to the qmk_firmware wiki!
 
 Here are some ZSA specific resources:
-* [Changelog](https://github.com/zsa/qmk_firmware/wiki/Changelog)
-* [Firmware 18->19 changes](https://github.com/zsa/qmk_firmware/compare/firmware18...zsa:firmware19)
-* [Wally](https://github.com/zsa/wally)
-* [Wally CLI](https://github.com/zsa/wally-cli)
-* [Oryx](https://configure.ergodox-ez.com/)
+* [Changelog](https://github.com/zsa/qmk_firmware/wiki/Changelog) - Text changelog for the firmware.
+* [Firmware 18->19 changes](https://github.com/zsa/qmk_firmware/compare/firmware18...zsa:firmware19) - a git compare between the two versions of the firmware.
+* [Wally](https://github.com/zsa/wally) - ZSA Wally GUI tool
+* [Wally CLI](https://github.com/zsa/wally-cli) - ZSA Wally CLI tool
+* [Oryx](https://configure.ergodox-ez.com/) - Web configurator for ZSA's boards
 
 Here are some additional resources:
 * [QMK Setup](docs.qmk.fm)
