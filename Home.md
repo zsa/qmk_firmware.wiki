@@ -8,7 +8,7 @@ Here are some ZSA specific resources:
 * [Oryx](https://configure.ergodox-ez.com/)
 
 Here are some additional resources:
-* [QMK Setup](docs.qmk.fm]
+* [QMK Setup](docs.qmk.fm)
 * [QMK Discord](https://discord.gg/Uq7gcHh)
 * [OLKB Sub-Reddit](https://www.reddit.com/r/olkb) - great place for QMK related stuff
-* [ErgoDox](https://www.reddit.com/r/ergodox] and [ErgoDoxEZ](https://www.reddit.com/r/ErgoDoxEZ) sub-reddits
+* [ErgoDox](https://www.reddit.com/r/ergodox) and [ErgoDoxEZ](https://www.reddit.com/r/ErgoDoxEZ) sub-reddits
