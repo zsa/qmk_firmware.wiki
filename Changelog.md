@@ -59,7 +59,9 @@
 * [Keyboard] Update to ZSA Boards (qmk#10119)
 
 
-
+## 2020-10-13
+* Fix issues with suspend code for ZSA split boards (qmk#10640)
+  * aka fix issues with keyboard sleep (#316)
 
 
 
