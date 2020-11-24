@@ -40,7 +40,6 @@
 * Indicator LEDs as config (#10816)
 * CLI: Udev related fixes and improvements (#10736)
 * Fix typo causing `redefined error` in keymap_french_osx (#10962)
-
 * hotfix: fix double mouse report sending on shared EP #325
 
 
