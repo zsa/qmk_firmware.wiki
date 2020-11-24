@@ -1,3 +1,49 @@
+# Staging
+
+## 2020-11-23
+
+* Add STM32F401/F411 to mcu_selection.mk (#10278)
+* Add STM32F401/F411 to ARM_PROCESSORS (#10362)
+* Add OLED driver function to determine if the screen is currently on (#10382)
+* Allow the use of a single IS31FL3731 LED driver
+* Fix issues with unused variables and functions preventing a clean com
+* Fix Belgian sendstring file (#10443)
+* Fix Belgian sendstring properly (#10444)
+* `setrgb()`: Use arrow operator (#10451)
+* MSYS2: Switch to arm-none-eabi-gcc package (#10421)
+* Fix SPLIT_KEYBOARD compilation for ATMega*U2, which doesn't have VBUS/OTG control (#10460)
+* IS31FL3741 driver fixup (#10519)
+* OLED driver fixes (#10377)
+* Fix for MIDI sustain effect issue (#10361)
+* Improve LAYOUT macro searching (#9530)
+* CLI: update subcommands to use return instead of exit() (#10323)
+* [CLI] Add c2json (#8817)
+* CLI: Fix MCU lists for `qmk info` (#10574)
+* CLI: Fix stripping of `ANY` from Configurator exports (#10585)
+* Fix STM32duino bootloader (#10648)
+* [CLI] Remove check for Input Club boards (#10636)
+* MSYS and WSL installation improvements (#10593)
+* 50-qmk.rules: Move udev rules from documentation into a file (#10664)
+* Fix CLI warning for Massdrop udev rule (#10691)
+* Added EEPROM emulation for STM32F042x6 series processors (#10685)
+* c2json: Fix TypeError on MSYS2 (#10709)
+* Fix RGB matrix for ATmegaxxU2 (#10723)
+* Update shell.nix (#10712)
+* [Core] IS31FL3731/36/37 bug fix (#10612)
+* Allow modified keycodes in Unicode input (#10658)
+* Fix KEYBOARD_SHARED_EP incompatibility with VIA (#9930)
+* Add brightness level API to OLED driver (#10772)
+* qmk info`: Add `--ascii` flag (#10793)
+* CLI: Add `qmk clean` (#10785)
+* Add support for 4 IS31FL3731 devices (#10860)
+* New command: qmk lint (#10761)
+* Indicator LEDs as config (#10816)
+* CLI: Udev related fixes and improvements (#10736)
+* Fix typo causing `redefined error` in keymap_french_osx (#10962)
+
+* hotfix: fix double mouse report sending on shared EP #325
+
+
 # Firmware 19
 
 ## 2020-10-28
