@@ -1,5 +1,8 @@
 # Firmware 19
 
+## 2020-10-28
+* Ad Estonian Keymap (qmk#8527)
+
 ## 2020-09-30
 * Add Kiibohd bootloader type to bootloader.mk (#9908)
 * MSYS2: install packages for dfu-programmer, dfu-util, teensy-loader-cli (#10007)
