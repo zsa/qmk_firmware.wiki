@@ -41,6 +41,49 @@
 * CLI: Udev related fixes and improvements (#10736)
 * Fix typo causing `redefined error` in keymap_french_osx (#10962)
 * hotfix: fix double mouse report sending on shared EP #325
+* Added mac variant of portuguese keymap (#326)
+
+## 2021-01-12
+
+* Recommend use of LED Indicator config (#10895)
+* Add references for is_keyboard_left() (#10850)
+* Remove references to ch-bootloader-jump.patch (#10998)
+* ST7565 tidyup (#10907)
+* Refactor qmk_install.sh (#10681)
+* 2020 November 28 Breaking Changes Update (#11053)
+* Fix int wrapping for timer_expired macros and use MAX defines for consistency and clarity (#10996)
+* nix-shell: add milc dependency (#11086)
+* Add default early-init bootloader to F042/F072. (#11120)
+* Fix missing define to map rgb_matrix function set to rgblight. (#11084)
+* Omit serial number if not defined (#11104)
+* Fix error handling in SPI master. (#11122)
+* Added OLED Initialized checks (#11129)
+* Add definitions for RGB off/black. (#11132)
+* add definition WS2812_BYTE_ORDER to fix RGB LED issues (#10184)
+* Update is31fl3731-simple (#7610)
+* Add missing hardware availability for Plank EZ (#11069)
+* Fixup config template to match <> instead of "" for includes. (#11166)
+* Fix warning logic when running 'qmk format -a' (#11177)
+* Normalise include statements in core code (#11153)
+* Fixed french quotes on canadian multilingual (#11183)
+* Fix incorrect search order for `rgblight_breathe_table.h` that `rgblight.c` includes. (#11192)
+* Add i2c 24LC64 eeprom (#11200)
+* CLI-ify rgblight_breathing_table_calc.c (#11174)
+* Normalise include statements in keyboard code (#11185)
+* Run cformat and dos2unix manually (#11235)
+* Various compilation fixes for avr-gcc 10 (#9269)
+* Add the ability to exclude keyboards from travis builds (#11178)
+* simplify qmk doctor to make room for #11208 (#11242)
+* Change keyboard json format to bring it inline with the current api
+* Follow symlinks when listing keyboards. (#11250)
+* Doctor: add check for .git folder (#11208)
+* Fix small typo in V-USB configuration descriptor (#11253)
+* Split of the doctor codebase (#11255)
+* Fix Issue #9533 - Delayed shift state handling (#11220)
+* Partial fix for Issue #9405 - Caps Lock not working with Unicode Map's XP on Linux 
+* V-USB: Fix initial dropped keypress (#11263)
+* chibios: honor PLATFORMASM in chibios build (#11219)
+* 
 
 
 # Firmware 19
