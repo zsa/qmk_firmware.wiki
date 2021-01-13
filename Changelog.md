@@ -97,7 +97,15 @@
 * Add target 'check-md5' to `build_keyboard.mk` (#11338)
 * speed up list_keyboards.sh
 * Return the make exit code for qmk compile and flash (#11402)
-* 
+* Fix broken Lighting Layers when RGBLIGHT_MAX_LAYERS > 16 (#11406)
+* Align ChibiOS spi_master behaviour with AVR (#11404)
+* arm_atsam: Use PROGRAM_CMD for :flash target if set (#11424)
+* Homebrew install: ignore pinned formulae in `brew upgrade` (#11423)
+* Fix Tap-Hold Configs (#11127)
+* Add build debug option to tmk_core/rules.mk (#11324)
+* Fix macOS build
+
+
 
 # Firmware 19
 
@@ -167,7 +175,11 @@
 * Fix issues with suspend code for ZSA split boards (qmk#10640)
   * aka fix issues with keyboard sleep (#316)
 
-
+## Hotfixes
+* Added mac variant of portuguese keymap (#326) 
+* feat: adds portuguese OSX contributions
+* feat: adds NO_AUTO_SHIFT_TAB define (#327)
+* [Keyboard] Disable Console on Planck EZ and Moonlander 
 
 
 # Firmware 18
