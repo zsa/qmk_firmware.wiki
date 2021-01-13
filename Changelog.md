@@ -83,8 +83,20 @@
 * Partial fix for Issue #9405 - Caps Lock not working with Unicode Map's XP on Linux 
 * V-USB: Fix initial dropped keypress (#11263)
 * chibios: honor PLATFORMASM in chibios build (#11219)
+* qmk fileformat`: only print complaints, and fix some of them (#11278)
+* Change include guards in quantum/ to pragma once (#11239)
+* Change include guards in tmk_core/ and drivers/ to pragma once (#11240)
+* Ensure single newline at EOF for core files (#11310)
+* remove some old and unused code from Makefile (#11336)
+* Remove MATRIX_IS_ON macro (#11330)
+* [Bug] Fix RGB Matrix Indicators (#11308)
+* Add missing Debian/Ubuntu dependency to the install script (#11348)
+* Add libusb-devel dependency for fedora (#11287)
+* Remove useless wait in AVR suspend code (#11352)
+* Missed a couple more `#pragma once`s (#11351)
+* Add target 'check-md5' to `build_keyboard.mk` (#11338)
+* speed up list_keyboards.sh
 * 
-
 
 # Firmware 19
 
