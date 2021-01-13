@@ -96,6 +96,7 @@
 * Missed a couple more `#pragma once`s (#11351)
 * Add target 'check-md5' to `build_keyboard.mk` (#11338)
 * speed up list_keyboards.sh
+* Return the make exit code for qmk compile and flash (#11402)
 * 
 
 # Firmware 19
