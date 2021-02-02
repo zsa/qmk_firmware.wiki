@@ -104,8 +104,13 @@
 * Fix Tap-Hold Configs (#11127)
 * Add build debug option to tmk_core/rules.mk (#11324)
 * Fix macOS build
+* [Keyboard] Fix printf calls in Moonlander matrix (#11511)
 
-
+2021-02-01
+* Stop sounds when suspended (#11553)
+* Address wake from sleep instability (#11450)
+* keymap_fr_ch: undef `CH_H` (#11537)
+* 
 
 # Firmware 19
 
