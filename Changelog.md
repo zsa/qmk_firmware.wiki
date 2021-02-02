@@ -110,7 +110,24 @@
 * Stop sounds when suspended (#11553)
 * Address wake from sleep instability (#11450)
 * keymap_fr_ch: undef `CH_H` (#11537)
-* 
+* Lighting Layers should be disabled when suspended (#11442)
+* Add support for shared EP on V-USB boards (#11103)
+* arm_atsam: temporarily lower raw HID endpoint/report size (#11554)
+* Adafruit BLE cleanups (#11556)
+* allow customizing decrease delay of rgb heatmap (#11322)
+* Add BGR byte order for WS2812 drivers (#11562)
+* Improve the compile and flash subcommands (#11334)
+* Generate version.h when compiling json files (#11581)
+* Add syscall fallbacks to ChibiOS builds (#11573)
+* Fixup declaration for _kill, add other missing syscalls, populate errno. (#11608)
+* Fix wrong key when "Music Map" is used with MAJOR_MODE. (#11234)
+* Add stm32-dfu and apm32-dfu to bootloader.mk (#11019)
+* Fix QMK_BUILDDATE (#11641)
+* add get_matrix_scan_rate() to tmk_core/common/keyboard.c (#11489)
+* Add rgblight_reload_from_eeprom() (#11411)
+* quantum.c send char cleanups (#11743)
+* CLI: Fix json flashing (#11765)
+
 
 # Firmware 19
 
