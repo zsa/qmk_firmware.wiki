@@ -1,6 +1,22 @@
 # Firmware 20 
 
 ## Important changes
+* 2020 November 28 Breaking Changes Update (#11053)
+  * Reconnect the USB if users wake up a computer from the keyboard to restore the USB state (#10088)
+  * Initialise EEPROM drivers at startup, instead of upon first execution (#10438)
+  * Split RGB_MATRIX_ENABLE into _ENABLE and _DRIVER (#10231)
+* Various Improvements to QMK CLI utility
+* [Core] IS31FL3731/36/37 bug fix (#10612)
+* Add support for 4 IS31FL3731 devices (#10860)
+* hotfix: fix double mouse report sending on shared EP #325
+* Fix int wrapping for timer_expired macros and use MAX defines for consistency and clarity (#10996)
+* add definition WS2812_BYTE_ORDER to fix RGB LED issues (#10184)
+* Fix Issue #9533 - Delayed shift state handling (#11220)
+* [Bug] Fix RGB Matrix Indicators (#11308)
+* Fix Tap-Hold Configs (#11127)
+* [Keyboard] Fix printf calls in Moonlander matrix (#11511)
+* Stop sounds when suspended (#11553)
+* Address wake from sleep instability (#11450)
 
 
 ## 2020-11-23
