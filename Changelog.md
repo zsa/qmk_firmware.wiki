@@ -27,7 +27,8 @@
 * Make Swap Hands use PROGMEM (qmk#12284) …
 * Fix how USB queue overflow is handled in chibios. (qmk#12576) …
 * eeprom_stm32: implement high density wear leveling (qmk#12567) …
-
+* Audio system overhaul (qmk#11820)
+* Massive folder re-organization of core files
 
 ## 2021-12-17
 
