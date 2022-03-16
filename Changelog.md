@@ -29,6 +29,14 @@
 * eeprom_stm32: implement high density wear leveling (qmk#12567) …
 * Audio system overhaul (qmk#11820)
 * Massive folder re-organization of core files
+* `qmk console` support
+* Bootmagic deprecation
+* Compilation database for VS Code (`qmk generate-compilation-database`)
+* USB Polling rate is 1kHz by default now
+* Legacy Macros and Action Function system removed
+* Core mcp23018 support (not implemented for Ergodox or Moonlander currently)
+* Combo system overhaul
+* 
 
 ## QMK Firmware 0.12.0
 
