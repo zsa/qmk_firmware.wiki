@@ -6,7 +6,7 @@ Here are some ZSA specific resources:
 * [Firmware 18->19 changes](https://github.com/zsa/qmk_firmware/compare/firmware18...zsa:firmware19) - a git compare between the two versions of the firmware.
 * [Wally](https://github.com/zsa/wally) - ZSA Wally GUI tool
 * [Wally CLI](https://github.com/zsa/wally-cli) - ZSA Wally CLI tool
-* [Oryx](https://configure.ergodox-ez.com/) - Web configurator for ZSA's boards
+* [Oryx](https://configure.zsa.io/) - Web configurator for ZSA's boards
 
 Here are some additional resources:
 * [QMK Setup](docs.qmk.fm)
