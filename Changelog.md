@@ -1,4 +1,4 @@
-# Firmware 21
+# Firmware 22
 
 ## Important Changes 
 
@@ -6,11 +6,10 @@
 * [Data-driven USB IDs Refactoring (](https://docs.qmk.fm/#/ChangeLog/20220827?id=usb-ids-refactoring)[#18152](https://github.com/qmk/qmk_firmware/pull/18152))
 * [Generic wear-leveling for EEPROM emulation (](https://docs.qmk.fm/#/ChangeLog/20220827?id=wear-leveling)[#16996](https://github.com/qmk/qmk_firmware/pull/16996), [#17376](https://github.com/qmk/qmk_firmware/pull/17376), [#18102](https://github.com/qmk/qmk_firmware/pull/18102))
 * [Pointing Device Improvements (](https://docs.qmk.fm/#/ChangeLog/20220827?id=pointing-device-improvements)[#16371](https://github.com/qmk/qmk_firmware/pull/16371), [#17111](https://github.com/qmk/qmk_firmware/pull/17111), [#17176](https://github.com/qmk/qmk_firmware/pull/17176), [#17482](https://github.com/qmk/qmk_firmware/pull/17482), [#17776](https://github.com/qmk/qmk_firmware/pull/17776), [#17613](https://github.com/qmk/qmk_firmware/pull/17613))
-* 
 
 ## ZSA Specific Changes
 
-* Reduce i2c timeouts for rgb led supported hardware (#360)
+* [Reduce i2c timeouts for rgb led supported hardware](https://github.com/zsa/qmk_firmware/pull/360)
 * [More aggressively send shift mod for autoshift and caps word](https://github.com/zsa/qmk_firmware/pull/357)
 * [Fix issues with RGB Matrix flags (](https://github.com/zsa/qmk_firmware/commit/764ac89d8db728175996ffb1830895d3b9fd83c8)https://github.com/zsa/qmk_firmware/pull/353[)](https://github.com/zsa/qmk_firmware/commit/764ac89d8db728175996ffb1830895d3b9fd83c8)
 * Remove Web USB (depreciated) (#361)
