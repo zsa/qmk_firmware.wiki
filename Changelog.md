@@ -26,7 +26,6 @@
   * Align sequencer keycodes ([#19875](https://github.com/qmk/qmk_firmware/pull/19875))
   * Align magic keycodes ([#19877](https://github.com/qmk/qmk_firmware/pull/19877))
   * Tri Layer Keys ([#19795](https://github.com/qmk/qmk_firmware/pull/19795))
-
 * Mouse keycode block moved to lower values ([#16076](https://github.com/qmk/qmk_firmware/pull/16076))
   * This fixes issues with mousekeys not working with LT/Layer Tap due to internal code handling
 * Prevent tap dance from wiping dynamic macros ([#17880](https://github.com/qmk/qmk_firmware/pull/17880))
@@ -49,7 +48,6 @@
 * Refactor rain pixel function ([#19606](https://github.com/qmk/qmk_firmware/pull/19606))
 * On-each-release tap dance function ([#20255](https://github.com/qmk/qmk_firmware/pull/20255))
 * RGB Matrix limit basic indicators to the last render ([#21169](https://github.com/qmk/qmk_firmware/pull/21169))
-
 * Fix layer switching from tap dances by redoing the keymap lookup ([#17935](https://github.com/qmk/qmk_firmware/pull/17935))
 * Fix mouse report comparison failing on shared EP (fixes KB preventing sleep) ([#18060](https://github.com/qmk/qmk_firmware/pull/18060))
 * Make Magic handling more consistent in Action Keycode handling ([#9126](https://github.com/qmk/qmk_firmware/pull/9126))
