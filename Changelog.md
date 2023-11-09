@@ -2,30 +2,6 @@
 
 ## Important changes
 
-* Keycodes have been overhauled and made more consistent
-  * Most internal keycodes have been changed/updated in some way
-  * Remove deprecated RESET keycode alias ([#18271](https://github.com/qmk/qmk_firmware/pull/18271))
-  * Better handle EEPROM reset keycode ([#18244](https://github.com/qmk/qmk_firmware/pull/18244))
-  * Deprecate `KC_LEAD` for `QK_LEAD` ([#18792](https://github.com/qmk/qmk_firmware/pull/18792))
-  * Deprecate `KC_LOCK` for `QK_LOCK` ([#18796](https://github.com/qmk/qmk_firmware/pull/18796))
-  * Deprecate `VLK_TOG` for `VK_TOGG` ([#18807](https://github.com/qmk/qmk_firmware/pull/18807))
-  * Deprecate `CAPS_WORD`/`CAPSWRD` for `CW_TOGG` ([#18834](https://github.com/qmk/qmk_firmware/pull/18834))
-  * Deprecate `KEY_OVERRIDE_*` keycodes for `KO_*` ([#18843](https://github.com/qmk/qmk_firmware/pull/18843))
-  * Deprecate `ONESHOT_*` keycodes for `QK_ONE_SHOT_*` ([#18844](https://github.com/qmk/qmk_firmware/pull/18844))
-  * Deprecate `SECURE_*` keycodes for `QK_SECURE_*` ([#18847](https://github.com/qmk/qmk_firmware/pull/18847))
-  * Remove `KC_DELT` ([#18882](https://github.com/qmk/qmk_firmware/pull/18882))
-  * Normalise Auto Shift keycodes ([#18892](https://github.com/qmk/qmk_firmware/pull/18892))
-  * Normalise Autocorrect keycodes ([#18893](https://github.com/qmk/qmk_firmware/pull/18893))
-  * Normalise Unicode keycodes ([#18898](https://github.com/qmk/qmk_firmware/pull/18898))
-  * Normalise Dynamic Macro keycodes ([#18939](https://github.com/qmk/qmk_firmware/pull/18939))
-  * Normalise MIDI keycodes ([#18972](https://github.com/qmk/qmk_firmware/pull/18972))
-  * Align audio keycode names ([#18962](https://github.com/qmk/qmk_firmware/pull/18962))
-  * Align dynamic tapping term keycode names ([#18963](https://github.com/qmk/qmk_firmware/pull/18963))
-  * Align haptic feedback keycode names ([#18964](https://github.com/qmk/qmk_firmware/pull/18964))
-  * Normalise Swap Hands keycodes ([#19720](https://github.com/qmk/qmk_firmware/pull/19720))
-  * Align sequencer keycodes ([#19875](https://github.com/qmk/qmk_firmware/pull/19875))
-  * Align magic keycodes ([#19877](https://github.com/qmk/qmk_firmware/pull/19877))
-  * Tri Layer Keys ([#19795](https://github.com/qmk/qmk_firmware/pull/19795))
 * Mouse keycode block moved to lower values ([#16076](https://github.com/qmk/qmk_firmware/pull/16076))
   * This fixes issues with mousekeys not working with LT/Layer Tap due to internal code handling
 * Prevent tap dance from wiping dynamic macros ([#17880](https://github.com/qmk/qmk_firmware/pull/17880))
@@ -56,6 +32,30 @@
 * Leader: remove `qk_` prefix ([#19304](https://github.com/qmk/qmk_firmware/pull/19304))
 * Tap Dance: remove `qk_` prefix ([#19313](https://github.com/qmk/qmk_firmware/pull/19313))
 * Fix OSMs getting stuck ([#20034](https://github.com/qmk/qmk_firmware/pull/20034))
+* Keycodes have been overhauled and made more consistent
+  * Most internal keycodes have been changed/updated in some way
+  * Remove deprecated RESET keycode alias ([#18271](https://github.com/qmk/qmk_firmware/pull/18271))
+  * Better handle EEPROM reset keycode ([#18244](https://github.com/qmk/qmk_firmware/pull/18244))
+  * Deprecate `KC_LEAD` for `QK_LEAD` ([#18792](https://github.com/qmk/qmk_firmware/pull/18792))
+  * Deprecate `KC_LOCK` for `QK_LOCK` ([#18796](https://github.com/qmk/qmk_firmware/pull/18796))
+  * Deprecate `VLK_TOG` for `VK_TOGG` ([#18807](https://github.com/qmk/qmk_firmware/pull/18807))
+  * Deprecate `CAPS_WORD`/`CAPSWRD` for `CW_TOGG` ([#18834](https://github.com/qmk/qmk_firmware/pull/18834))
+  * Deprecate `KEY_OVERRIDE_*` keycodes for `KO_*` ([#18843](https://github.com/qmk/qmk_firmware/pull/18843))
+  * Deprecate `ONESHOT_*` keycodes for `QK_ONE_SHOT_*` ([#18844](https://github.com/qmk/qmk_firmware/pull/18844))
+  * Deprecate `SECURE_*` keycodes for `QK_SECURE_*` ([#18847](https://github.com/qmk/qmk_firmware/pull/18847))
+  * Remove `KC_DELT` ([#18882](https://github.com/qmk/qmk_firmware/pull/18882))
+  * Normalise Auto Shift keycodes ([#18892](https://github.com/qmk/qmk_firmware/pull/18892))
+  * Normalise Autocorrect keycodes ([#18893](https://github.com/qmk/qmk_firmware/pull/18893))
+  * Normalise Unicode keycodes ([#18898](https://github.com/qmk/qmk_firmware/pull/18898))
+  * Normalise Dynamic Macro keycodes ([#18939](https://github.com/qmk/qmk_firmware/pull/18939))
+  * Normalise MIDI keycodes ([#18972](https://github.com/qmk/qmk_firmware/pull/18972))
+  * Align audio keycode names ([#18962](https://github.com/qmk/qmk_firmware/pull/18962))
+  * Align dynamic tapping term keycode names ([#18963](https://github.com/qmk/qmk_firmware/pull/18963))
+  * Align haptic feedback keycode names ([#18964](https://github.com/qmk/qmk_firmware/pull/18964))
+  * Normalise Swap Hands keycodes ([#19720](https://github.com/qmk/qmk_firmware/pull/19720))
+  * Align sequencer keycodes ([#19875](https://github.com/qmk/qmk_firmware/pull/19875))
+  * Align magic keycodes ([#19877](https://github.com/qmk/qmk_firmware/pull/19877))
+  * Tri Layer Keys ([#19795](https://github.com/qmk/qmk_firmware/pull/19795))
 
 
 ## ZSA Specific Changes
@@ -66,7 +66,7 @@
 
 ## QMK Firmware 0.22.0
 
-Core:
+### Core
 * quantum: led: split out led_update_ports() for customization of led behaviour ([#14452](https://github.com/qmk/qmk_firmware/pull/14452))
 * Add getreuer's Autocorrect feature to core ([#15699](https://github.com/qmk/qmk_firmware/pull/15699))
 * Move mousekey keycodes into newly freed up keycode block ([#16076](https://github.com/qmk/qmk_firmware/pull/16076))
@@ -379,7 +379,7 @@ Core:
 * Simplfy RGB/LED matrix effect logic ([#21703](https://github.com/qmk/qmk_firmware/pull/21703))
 * OLED: driver naming cleanups ([#21710](https://github.com/qmk/qmk_firmware/pull/21710))
 
-CLI:
+### CLI
 * Reject json with duplicate keys ([#18108](https://github.com/qmk/qmk_firmware/pull/18108))
 * Add pointing device support to data driven config ([#18215](https://github.com/qmk/qmk_firmware/pull/18215))
 * Disconnect `usb.device_ver` ([#18259](https://github.com/qmk/qmk_firmware/pull/18259))
@@ -423,7 +423,7 @@ CLI:
 * feat, docs: WB32 flashing ([#21217](https://github.com/qmk/qmk_firmware/pull/21217))
 * Improve error messages when layout key matrix row/col is OOB ([#21640](https://github.com/qmk/qmk_firmware/pull/21640))
 
-Submodule updates:
+### Submodule updates
 * Use a macro to compute the size of arrays at compile time ([#18044](https://github.com/qmk/qmk_firmware/pull/18044))
 * Update pico-sdk to version 1.4.0 ([#18423](https://github.com/qmk/qmk_firmware/pull/18423))
 * Update ChibiOS[-Contrib], SIO driver, configs ([#17915](https://github.com/qmk/qmk_firmware/pull/17915))
@@ -433,7 +433,7 @@ Submodule updates:
 * Update ChibiOS to latest stable 21.11.x ([#20470](https://github.com/qmk/qmk_firmware/pull/20470))
 * Update ChibiOS-Contrib ([#21553](https://github.com/qmk/qmk_firmware/pull/21553))
 
-Others:
+### Others
 * Add DD mapping for LED/RGB Matrix max brightness ([#18403](https://github.com/qmk/qmk_firmware/pull/18403))
 * Add DD mapping for LED/RGB Matrix split count ([#18408](https://github.com/qmk/qmk_firmware/pull/18408))
 * Add DD mapping for LED/RGB Matrix HSVS steps ([#18414](https://github.com/qmk/qmk_firmware/pull/18414))
@@ -456,7 +456,7 @@ Others:
 * Rework info.json reference ([#21324](https://github.com/qmk/qmk_firmware/pull/21324))
 * Enable auto-merge of develop to riot ([#21389](https://github.com/qmk/qmk_firmware/pull/21389))
 
-Bugs:
+### Bugs
 * Fix layer switching from tap dances by redoing the keymap lookup ([#17935](https://github.com/qmk/qmk_firmware/pull/17935))
 * ws2812: replace RGBLED_NUM with driver-owned constant to decouple driver from RGBLEDs/RGBMATRIX defines ([#18036](https://github.com/qmk/qmk_firmware/pull/18036))
 * Prevent USB peripheral fault when restarting USB on WB32 MCUs ([#18058](https://github.com/qmk/qmk_firmware/pull/18058))
