@@ -39,6 +39,8 @@ Compliance checks were run against QMK firmwares for the most popular ARM microc
 
 * `send_report` in LUFA/AVR changed to a boolean function type to match ChibiOS/ARM
 * Oryx code consolidated to `keyboards/zsa/common`.  This should allow the code to be more easily maintained and updated.
+* Layer Lock support ([#23430](https://github.com/qmk/qmk_firmware/pull/23430))
+* Achordion Support
 
 # Firmware 23
 
