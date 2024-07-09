@@ -1,3 +1,40 @@
+# Firmware 24
+
+This version is a massive change from previous versions, as this doesn't build upon them but is a hard reset from upstream.  
+
+## Important Changes
+
+Previous version matched [0.22.0](https://github.com/qmk/qmk_firmware/tree/0.22.0), whereas this updates to [0.25.10](https://github.com/qmk/qmk_firmware/tree/0.22.0).
+
+* [0.23](https://docs.qmk.fm/ChangeLog/20231126)
+* [0.24](https://docs.qmk.fm/ChangeLog/20240225)
+* [0.25](https://docs.qmk.fm/ChangeLog/20240526)
+
+## Major notable changes
+
+* [External Userspace support](https://docs.qmk.fm/newbs_external_userspace)
+* [Improved shutdown callbacks](https://github.com/qmk/qmk_firmware/pull/20160)
+* RGB/LED driver cleanup (30 PRs)
+* Peripheral subsystem enabling ([#22253](https://github.com/qmk/qmk_firmware/pull/22253), [#22448](https://github.com/qmk/qmk_firmware/pull/22448), [#22106](https://github.com/qmk/qmk_firmware/pull/22106))
+    Rather than adding to SRC, `I2C_DRIVER_REQUIRED = yes` would be used. This includes some additional handling for the hardware config.
+* Renaming Arduino-style GPIO pin functions ([#23085](https://github.com/qmk/qmk_firmware/pull/23085), [#23093](https://github.com/qmk/qmk_firmware/pull/23093))
+* I2C driver API Changes ([#22905](https://github.com/qmk/qmk_firmware/pull/22905))
+* DIP Switch Mapping ([#22543](https://github.com/qmk/qmk_firmware/pull/22543))
+* Insert delay between shifted chars in send_string_with_delay ([#19280](https://github.com/qmk/qmk_firmware/pull/19280))
+* Remove deprecated quantum keycodes ([#23407](https://github.com/qmk/qmk_firmware/pull/23407))
+* Introduction of keyboard.json ([22891](https://github.com/qmk/qmk_firmware/pull/22891))
+* Refactor ChibiOS USB endpoints to be fully async ([#21656](https://github.com/qmk/qmk_firmware/pull/21656))
+
+### Special Notes
+
+#### Refactor ChibiOS USB endpoints to be fully async ([#21656](https://github.com/qmk/qmk_firmware/pull/21656))
+
+For most users, this change will mean suspend and resume on ARM-based boards works correctly. Others will notice that their keyboard now works correctly in BIOS/UEFI.
+
+Essentially, changes were made in the internals of how QMK interacts with USB for ARM-based devices. Before this change, whenever a packet was attempted to be sent from the keyboard to the host machine, QMK would wait for the transmission to complete. After this change, those packets are queued and sent when opportune; this results in much better "correctness" as far as the USB protocol is concerned, and means far less likelihood of failure scenarios such as "stuck keys" or "random lockups" and the like.
+
+Compliance checks were run against QMK firmwares for the most popular ARM microcontrollers, as well as suspend/resume tests. As far as we can tell, a whole host of hard-to-reproduce issues are mitigated by this change.
+
 # Firmware 23
 
 ## Important changes
