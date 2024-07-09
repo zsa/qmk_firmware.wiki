@@ -35,6 +35,11 @@ Essentially, changes were made in the internals of how QMK interacts with USB fo
 
 Compliance checks were run against QMK firmwares for the most popular ARM microcontrollers, as well as suspend/resume tests. As far as we can tell, a whole host of hard-to-reproduce issues are mitigated by this change.
 
+## ZSA Specific Changes
+
+* `send_report` in LUFA/AVR changed to a boolean function type to match ChibiOS/ARM
+* Oryx code consolidated to `keyboards/zsa/common`.  This should allow the code to be more easily maintained and updated.
+
 # Firmware 23
 
 ## Important changes
